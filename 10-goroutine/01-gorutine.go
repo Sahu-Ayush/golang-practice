@@ -19,6 +19,8 @@ func task(name string) {
 // 	task("B")
 // }
 
+
+// With goroutines, the tasks will run concurrently, meaning that both task "A" and task "B" will start at the same time. This allows for more efficient use of time, as both tasks can execute simultaneously. The output will interleave as both tasks run concurrently, and the total execution time may be reduced compared to running the tasks sequentially.	
 func main() {
 	go task("A")
 	task("B")
