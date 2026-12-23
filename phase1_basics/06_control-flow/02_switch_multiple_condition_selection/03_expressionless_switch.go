@@ -12,7 +12,7 @@ const (
 func main() {
 	cpuUsage := 78
 
-	switch {
+	switch { // no expression to evaluate with switch directive
 	case cpuUsage >= 90:
 		fmt.Printf(Red+"Critical - %d\n"+Reset, cpuUsage)
 	case cpuUsage >= 75:
