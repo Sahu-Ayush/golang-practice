@@ -16,7 +16,7 @@ func main(){
 	var cpuUsage int
 
 	fmt.Println("Enter CPU usage: ")
-	fmt.Scanln(&cpuUsage)
+	Scanln(&cpuUsage)
 
 	if cpuUsage >= 90 {
 		fmt.Printf(Red + "Critical - CPU usage is %d\n" + Reset, cpuUsage)
