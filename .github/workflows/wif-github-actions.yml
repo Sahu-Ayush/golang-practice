@@ -1,0 +1,30 @@
+# name: WIF PoC
+
+# on: [push]
+
+# jobs:
+#   run-gcs-poc:
+#     runs-on: ubuntu-latest
+#     permissions:
+#       id-token: write
+#       contents: read
+#     steps:
+#     - uses: actions/checkout@v4
+
+#     - name: Authenticate to GCP using Workload Identity Federation
+#       uses: google-github-actions/auth@v1
+#       with:
+#         workload_identity_provider: "projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/POOL/providers/PROVIDER"
+#         service_account: "SERVICE_ACCOUNT_EMAIL"
+
+#     - name: Set up Go
+#       uses: actions/setup-go@v4
+#       with:
+#         go-version: '1.20'
+
+#     - name: Run GCSPoC
+#       run: |
+#         cd poc-gcp-auth/adc
+#         go run . ${{ secrets.TEST_BUCKET }}
+
+#     # Note: Replace PROJECT_NUMBER, POOL, PROVIDER and SERVICE_ACCOUNT_EMAIL with actual values.
