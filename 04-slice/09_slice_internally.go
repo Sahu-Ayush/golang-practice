@@ -34,4 +34,3 @@ func main() {
 // slc:  [0 0 0 404]
 // len:  4
 // capacity:  5
-// ┌─(~/mac-wd/gola
