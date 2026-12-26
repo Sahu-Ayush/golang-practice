@@ -12,8 +12,10 @@ func main() {
 
 	value := values[0]
 	
-	number, ok := value.(int)
+	fmt.Println("value: ", value)
 
+	number, ok := value.(int)
+	fmt.Println("value.(int): ", value.(int))
 	if ok {
 		fmt.Println("Number", number)
 	}
