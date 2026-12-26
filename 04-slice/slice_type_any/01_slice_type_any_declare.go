@@ -15,4 +15,7 @@ func main() {
 
 	fmt.Println(values)
 
+	fmt.Println(values[0])
+	fmt.Println(values[1])
+
 }
